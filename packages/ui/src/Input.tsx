@@ -25,7 +25,7 @@ export const Input: React.FC<InputProps> = ({
 }) => {
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     if (onChange) {
-      onChange(e.target.value);
+      onChange((e.target as HTMLInputElement).value);
     }
   };
 
