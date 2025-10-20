@@ -1,0 +1,38 @@
+name: Deploy Preview
+
+on:
+  pull_request:
+    branches: [ main, staging ]
+
+jobs:
+  deploy-preview:
+    name: Deploy Preview to Vercel
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v2
+        with:
+          version: 8
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build Web
+        run: pnpm build:web
+        env:
+          NEXT_PUBLIC_API_URL: ${{ secrets.PREVIEW_API_URL }}
+
+      - name: Deploy to Vercel Preview
+        run: echo "Deploy to Vercel preview environment"
+        # Add Vercel deployment commands here
+

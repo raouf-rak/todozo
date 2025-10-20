@@ -1,0 +1,23 @@
+{
+  "welcome": {
+    "title": "Bienvenue sur Todozo",
+    "subtitle": "Gérez vos tâches, partagez vos réalisations et obtenez des suggestions IA",
+    "getStarted": "Commencer",
+    "learnMore": "En savoir plus"
+  },
+  "features": {
+    "tasks": {
+      "title": "Gestion des tâches",
+      "description": "Créez, organisez et suivez vos tâches quotidiennes avec des rappels récurrents"
+    },
+    "social": {
+      "title": "Réseau social",
+      "description": "Partagez vos réalisations et suivez vos amis dans leur parcours"
+    },
+    "ai": {
+      "title": "Compagnon IA",
+      "description": "Obtenez des suggestions de tâches intelligentes alimentées par l'IA pour booster votre productivité"
+    }
+  }
+}
+

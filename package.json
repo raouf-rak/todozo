@@ -1,0 +1,31 @@
+{
+  "name": "todozo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Todozo - Social To-Do App with AI Companion",
+  "scripts": {
+    "dev": "concurrently \"pnpm dev:backend\" \"pnpm dev:web\"",
+    "dev:web": "pnpm --filter web dev",
+    "dev:mobile": "pnpm --filter mobile start",
+    "dev:backend": "pnpm --filter backend dev",
+    "build": "pnpm build:backend && pnpm build:web",
+    "build:web": "pnpm --filter web build",
+    "build:mobile": "pnpm --filter mobile build",
+    "build:backend": "pnpm --filter backend build",
+    "lint": "pnpm --filter \"./apps/**\" lint && pnpm --filter backend lint",
+    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md}\"",
+    "typecheck": "pnpm --filter \"./apps/**\" typecheck && pnpm --filter backend typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "concurrently": "^8.2.2",
+    "eslint": "^8.55.0",
+    "prettier": "^3.1.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
+

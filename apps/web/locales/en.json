@@ -1,0 +1,27 @@
+{
+  "welcome": {
+    "title": "Welcome to Todozo",
+    "subtitle": "Manage your tasks, share your achievements, and get AI-powered suggestions",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "features": {
+    "tasks": {
+      "title": "Task Management",
+      "description": "Create, organize, and track your daily tasks with recurring reminders"
+    },
+    "social": {
+      "title": "Social Feed",
+      "description": "Share your accomplishments and follow friends on their journey"
+    },
+    "ai": {
+      "title": "AI Companion",
+      "description": "Get intelligent task suggestions powered by AI to boost your productivity"
+    }
+  },
+  "api": {
+    "title": "API Status",
+    "description": "Backend API is ready to connect. Check the health endpoint to verify."
+  }
+}
+
